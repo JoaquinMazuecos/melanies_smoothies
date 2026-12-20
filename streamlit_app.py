@@ -1,9 +1,9 @@
 # Import python packages
 import streamlit as st
 #from snowflake.snowpark.context import get_active_session
-import snowflake.snowpark
 from snowflake.snowpark.functions import col
-
+st.write("Snowpark version:", snowflake.snowpark.__version__)
+st.write("Snowpark location:", snowflake.snowpark.__file__)
 # Write directly to the app
 st.title(f"Customize Your Smoothie! :balloon:")
 st.write(
